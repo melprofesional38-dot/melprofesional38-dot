@@ -1,6 +1,6 @@
 # Hola, soy Melissa Romero 👋
 
-**Desarrolladora web** · WordPress · PHP · JavaScript · Odoo
+**Desarrolladora Full Stack** · WordPress · PHP · JavaScript · Odoo · QA · Automatización con IA
 Bogotá, Colombia · Estudiante de Ingeniería de Sistemas y Ciencias de la Computación + Ciencia de Datos (Universidad Central)
 
 Desarrollo y mantengo sitios y aplicaciones web. Me enfoco en que los sitios estén **actualizados, seguros, rápidos y respaldados**, y en resolver incidencias de forma ordenada y documentada.
